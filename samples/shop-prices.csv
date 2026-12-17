@@ -1,0 +1,1041 @@
+Week,Product,Store,Price,On sale
+2025-01-06,Headphones,Northgate,₹8909,No
+2025-01-06,Headphones,Bright & Co,₹9409,No
+2025-01-06,Headphones,Papaya,₹8799,No
+2025-01-06,Headphones,Corner Cart,₹9069,No
+2025-01-06,Desk lamp,Northgate,₹1859,No
+2025-01-06,Desk lamp,Bright & Co,₹1979,No
+2025-01-06,Desk lamp,Papaya,₹1829,No
+2025-01-06,Desk lamp,Corner Cart,₹1909,No
+2025-01-06,Backpack,Northgate,₹2469,No
+2025-01-06,Backpack,Bright & Co,₹2599,No
+2025-01-06,Backpack,Papaya,₹2399,No
+2025-01-06,Backpack,Corner Cart,₹2549,No
+2025-01-06,Kettle,Northgate,₹1579,No
+2025-01-06,Kettle,Bright & Co,₹1639,No
+2025-01-06,Kettle,Papaya,₹1529,No
+2025-01-06,Kettle,Corner Cart,₹1629,No
+2025-01-06,Keyboard,Northgate,₹4019,No
+2025-01-06,Keyboard,Bright & Co,₹4089,No
+2025-01-06,Keyboard,Papaya,₹3869,No
+2025-01-06,Keyboard,Corner Cart,₹4109,No
+2025-01-13,Headphones,Northgate,₹8889,No
+2025-01-13,Headphones,Bright & Co,₹9209,No
+2025-01-13,Headphones,Papaya,₹7439,Yes
+2025-01-13,Headphones,Corner Cart,₹8969,No
+2025-01-13,Desk lamp,Northgate,₹1849,No
+2025-01-13,Desk lamp,Bright & Co,₹1989,No
+2025-01-13,Desk lamp,Papaya,₹1829,No
+2025-01-13,Desk lamp,Corner Cart,₹1909,No
+2025-01-13,Backpack,Northgate,₹2489,No
+2025-01-13,Backpack,Bright & Co,₹2619,No
+2025-01-13,Backpack,Papaya,₹2379,No
+2025-01-13,Backpack,Corner Cart,₹2579,No
+2025-01-13,Kettle,Northgate,₹1569,No
+2025-01-13,Kettle,Bright & Co,₹1639,No
+2025-01-13,Kettle,Papaya,₹1509,No
+2025-01-13,Kettle,Corner Cart,₹1609,No
+2025-01-13,Keyboard,Northgate,₹3949,No
+2025-01-13,Keyboard,Bright & Co,₹4039,No
+2025-01-13,Keyboard,Papaya,₹3859,No
+2025-01-13,Keyboard,Corner Cart,₹4089,No
+2025-01-20,Headphones,Northgate,₹8859,No
+2025-01-20,Headphones,Bright & Co,₹9269,No
+2025-01-20,Headphones,Papaya,₹8749,No
+2025-01-20,Headphones,Corner Cart,₹8959,No
+2025-01-20,Desk lamp,Northgate,₹1839,No
+2025-01-20,Desk lamp,Bright & Co,₹1979,No
+2025-01-20,Desk lamp,Papaya,₹1819,No
+2025-01-20,Desk lamp,Corner Cart,₹1909,No
+2025-01-20,Backpack,Northgate,₹2529,No
+2025-01-20,Backpack,Bright & Co,₹2579,No
+2025-01-20,Backpack,Papaya,₹1999,Yes
+2025-01-20,Backpack,Corner Cart,₹2549,No
+2025-01-20,Kettle,Northgate,₹1589,No
+2025-01-20,Kettle,Bright & Co,₹1609,No
+2025-01-20,Kettle,Papaya,₹1519,No
+2025-01-20,Kettle,Corner Cart,₹1649,No
+2025-01-20,Keyboard,Northgate,₹3919,No
+2025-01-20,Keyboard,Bright & Co,₹4079,No
+2025-01-20,Keyboard,Papaya,₹3849,No
+2025-01-20,Keyboard,Corner Cart,₹4079,No
+2025-01-27,Headphones,Northgate,₹8809,No
+2025-01-27,Headphones,Bright & Co,₹9219,No
+2025-01-27,Headphones,Papaya,₹8759,No
+2025-01-27,Headphones,Corner Cart,₹8909,No
+2025-01-27,Desk lamp,Northgate,₹1839,No
+2025-01-27,Desk lamp,Bright & Co,₹1999,No
+2025-01-27,Desk lamp,Papaya,₹1829,No
+2025-01-27,Desk lamp,Corner Cart,₹1909,No
+2025-01-27,Backpack,Northgate,₹2539,No
+2025-01-27,Backpack,Bright & Co,₹2599,No
+2025-01-27,Backpack,Papaya,₹2369,No
+2025-01-27,Backpack,Corner Cart,₹2549,No
+2025-01-27,Kettle,Northgate,₹1589,No
+2025-01-27,Kettle,Bright & Co,₹1609,No
+2025-01-27,Kettle,Papaya,₹1529,No
+2025-01-27,Kettle,Corner Cart,₹1649,No
+2025-01-27,Keyboard,Northgate,₹3859,No
+2025-01-27,Keyboard,Bright & Co,₹4069,No
+2025-01-27,Keyboard,Papaya,₹3849,No
+2025-01-27,Keyboard,Corner Cart,₹4099,No
+2025-02-03,Headphones,Northgate,₹8969,No
+2025-02-03,Headphones,Bright & Co,₹9139,No
+2025-02-03,Headphones,Papaya,₹8769,No
+2025-02-03,Headphones,Corner Cart,₹8939,No
+2025-02-03,Desk lamp,Northgate,₹1839,No
+2025-02-03,Desk lamp,Bright & Co,₹2009,No
+2025-02-03,Desk lamp,Papaya,₹1839,No
+2025-02-03,Desk lamp,Corner Cart,₹1919,No
+2025-02-03,Backpack,Northgate,₹2539,No
+2025-02-03,Backpack,Bright & Co,₹2619,No
+2025-02-03,Backpack,Papaya,₹2359,No
+2025-02-03,Backpack,Corner Cart,₹2529,No
+2025-02-03,Kettle,Northgate,₹1579,No
+2025-02-03,Kettle,Bright & Co,₹1609,No
+2025-02-03,Kettle,Papaya,₹1549,No
+2025-02-03,Kettle,Corner Cart,₹1659,No
+2025-02-03,Keyboard,Northgate,₹3859,No
+2025-02-03,Keyboard,Bright & Co,₹4049,No
+2025-02-03,Keyboard,Papaya,₹3849,No
+2025-02-03,Keyboard,Corner Cart,₹4089,No
+2025-02-10,Headphones,Northgate,₹8929,No
+2025-02-10,Headphones,Bright & Co,₹9169,No
+2025-02-10,Headphones,Papaya,₹8869,No
+2025-02-10,Headphones,Corner Cart,₹8919,No
+2025-02-10,Desk lamp,Northgate,₹1869,No
+2025-02-10,Desk lamp,Bright & Co,₹1999,No
+2025-02-10,Desk lamp,Papaya,₹1559,Yes
+2025-02-10,Desk lamp,Corner Cart,₹1939,No
+2025-02-10,Backpack,Northgate,₹2509,No
+2025-02-10,Backpack,Bright & Co,₹2639,No
+2025-02-10,Backpack,Papaya,₹2009,Yes
+2025-02-10,Backpack,Corner Cart,₹2529,No
+2025-02-10,Kettle,Northgate,₹1569,No
+2025-02-10,Kettle,Bright & Co,₹1589,No
+2025-02-10,Kettle,Papaya,₹1509,No
+2025-02-10,Kettle,Corner Cart,₹1649,No
+2025-02-10,Keyboard,Northgate,₹3919,No
+2025-02-10,Keyboard,Bright & Co,₹4029,No
+2025-02-10,Keyboard,Papaya,₹3859,No
+2025-02-10,Keyboard,Corner Cart,₹4079,No
+2025-02-17,Headphones,Northgate,₹8809,No
+2025-02-17,Headphones,Bright & Co,₹9079,No
+2025-02-17,Headphones,Papaya,₹7579,Yes
+2025-02-17,Headphones,Corner Cart,₹8979,No
+2025-02-17,Desk lamp,Northgate,₹1849,No
+2025-02-17,Desk lamp,Bright & Co,₹2019,No
+2025-02-17,Desk lamp,Papaya,₹1819,No
+2025-02-17,Desk lamp,Corner Cart,₹1919,No
+2025-02-17,Backpack,Northgate,₹2529,No
+2025-02-17,Backpack,Bright & Co,₹2649,No
+2025-02-17,Backpack,Papaya,₹2379,No
+2025-02-17,Backpack,Corner Cart,₹2539,No
+2025-02-17,Kettle,Northgate,₹1329,Yes
+2025-02-17,Kettle,Bright & Co,₹1599,No
+2025-02-17,Kettle,Papaya,₹1299,Yes
+2025-02-17,Kettle,Corner Cart,₹1639,No
+2025-02-17,Keyboard,Northgate,₹3919,No
+2025-02-17,Keyboard,Bright & Co,₹4019,No
+2025-02-17,Keyboard,Papaya,₹3289,Yes
+2025-02-17,Keyboard,Corner Cart,₹4079,No
+2025-02-24,Headphones,Northgate,₹8849,No
+2025-02-24,Headphones,Bright & Co,₹9029,No
+2025-02-24,Headphones,Papaya,₹8859,No
+2025-02-24,Headphones,Corner Cart,₹8869,No
+2025-02-24,Desk lamp,Northgate,₹1869,No
+2025-02-24,Desk lamp,Bright & Co,₹2049,No
+2025-02-24,Desk lamp,Papaya,₹1839,No
+2025-02-24,Desk lamp,Corner Cart,₹1929,No
+2025-02-24,Backpack,Northgate,₹2539,No
+2025-02-24,Backpack,Bright & Co,₹2649,No
+2025-02-24,Backpack,Papaya,₹2379,No
+2025-02-24,Backpack,Corner Cart,₹2549,No
+2025-02-24,Kettle,Northgate,₹1579,No
+2025-02-24,Kettle,Bright & Co,₹1589,No
+2025-02-24,Kettle,Papaya,₹1309,Yes
+2025-02-24,Kettle,Corner Cart,₹1649,No
+2025-02-24,Keyboard,Northgate,₹3879,No
+2025-02-24,Keyboard,Bright & Co,₹3989,No
+2025-02-24,Keyboard,Papaya,₹3919,No
+2025-02-24,Keyboard,Corner Cart,₹4109,No
+2025-03-03,Headphones,Northgate,₹8889,No
+2025-03-03,Headphones,Bright & Co,₹9059,No
+2025-03-03,Headphones,Papaya,₹8899,No
+2025-03-03,Headphones,Corner Cart,₹8919,No
+2025-03-03,Desk lamp,Northgate,₹1859,No
+2025-03-03,Desk lamp,Bright & Co,₹2059,No
+2025-03-03,Desk lamp,Papaya,₹1829,No
+2025-03-03,Desk lamp,Corner Cart,₹1909,No
+2025-03-03,Backpack,Northgate,₹2539,No
+2025-03-03,Backpack,Bright & Co,₹2669,No
+2025-03-03,Backpack,Papaya,₹2399,No
+2025-03-03,Backpack,Corner Cart,₹2169,Yes
+2025-03-03,Kettle,Northgate,₹1329,Yes
+2025-03-03,Kettle,Bright & Co,₹1579,No
+2025-03-03,Kettle,Papaya,₹1519,No
+2025-03-03,Kettle,Corner Cart,₹1679,No
+2025-03-03,Keyboard,Northgate,₹3869,No
+2025-03-03,Keyboard,Bright & Co,₹4009,No
+2025-03-03,Keyboard,Papaya,₹3989,No
+2025-03-03,Keyboard,Corner Cart,₹4139,No
+2025-03-10,Headphones,Northgate,₹8939,No
+2025-03-10,Headphones,Bright & Co,₹8979,No
+2025-03-10,Headphones,Papaya,₹8749,No
+2025-03-10,Headphones,Corner Cart,₹8919,No
+2025-03-10,Desk lamp,Northgate,₹1849,No
+2025-03-10,Desk lamp,Bright & Co,₹2059,No
+2025-03-10,Desk lamp,Papaya,₹1849,No
+2025-03-10,Desk lamp,Corner Cart,₹1889,No
+2025-03-10,Backpack,Northgate,₹2539,No
+2025-03-10,Backpack,Bright & Co,₹2669,No
+2025-03-10,Backpack,Papaya,₹2059,Yes
+2025-03-10,Backpack,Corner Cart,₹2169,Yes
+2025-03-10,Kettle,Northgate,₹1559,No
+2025-03-10,Kettle,Bright & Co,₹1599,No
+2025-03-10,Kettle,Papaya,₹1289,Yes
+2025-03-10,Kettle,Corner Cart,₹1679,No
+2025-03-10,Keyboard,Northgate,₹3839,No
+2025-03-10,Keyboard,Bright & Co,₹3999,No
+2025-03-10,Keyboard,Papaya,₹3979,No
+2025-03-10,Keyboard,Corner Cart,₹4119,No
+2025-03-17,Headphones,Northgate,₹8959,No
+2025-03-17,Headphones,Bright & Co,₹8959,No
+2025-03-17,Headphones,Papaya,₹8709,No
+2025-03-17,Headphones,Corner Cart,₹8909,No
+2025-03-17,Desk lamp,Northgate,₹1829,No
+2025-03-17,Desk lamp,Bright & Co,₹2059,No
+2025-03-17,Desk lamp,Papaya,₹1869,No
+2025-03-17,Desk lamp,Corner Cart,₹1889,No
+2025-03-17,Backpack,Northgate,₹2539,No
+2025-03-17,Backpack,Bright & Co,₹2649,No
+2025-03-17,Backpack,Papaya,₹2419,No
+2025-03-17,Backpack,Corner Cart,₹2179,Yes
+2025-03-17,Kettle,Northgate,₹1559,No
+2025-03-17,Kettle,Bright & Co,₹1609,No
+2025-03-17,Kettle,Papaya,₹1539,No
+2025-03-17,Kettle,Corner Cart,₹1679,No
+2025-03-17,Keyboard,Northgate,₹3849,No
+2025-03-17,Keyboard,Bright & Co,₹3989,No
+2025-03-17,Keyboard,Papaya,₹3979,No
+2025-03-17,Keyboard,Corner Cart,₹4149,No
+2025-03-24,Headphones,Northgate,₹8859,No
+2025-03-24,Headphones,Bright & Co,₹11639,No
+2025-03-24,Headphones,Papaya,₹7379,Yes
+2025-03-24,Headphones,Corner Cart,₹8859,No
+2025-03-24,Desk lamp,Northgate,₹1819,No
+2025-03-24,Desk lamp,Bright & Co,₹2689,No
+2025-03-24,Desk lamp,Papaya,₹1869,No
+2025-03-24,Desk lamp,Corner Cart,₹1869,No
+2025-03-24,Backpack,Northgate,₹2529,No
+2025-03-24,Backpack,Bright & Co,₹3419,No
+2025-03-24,Backpack,Papaya,₹2429,No
+2025-03-24,Backpack,Corner Cart,₹2549,No
+2025-03-24,Kettle,Northgate,₹1329,Yes
+2025-03-24,Kettle,Bright & Co,₹2109,No
+2025-03-24,Kettle,Papaya,₹1549,No
+2025-03-24,Kettle,Corner Cart,₹1699,No
+2025-03-24,Keyboard,Northgate,₹3789,No
+2025-03-24,Keyboard,Bright & Co,₹5169,No
+2025-03-24,Keyboard,Papaya,₹4009,No
+2025-03-24,Keyboard,Corner Cart,₹4169,No
+2025-03-31,Headphones,Northgate,₹8869,No
+2025-03-31,Headphones,Bright & Co,₹11659,No
+2025-03-31,Headphones,Papaya,₹8739,No
+2025-03-31,Headphones,Corner Cart,₹8759,No
+2025-03-31,Desk lamp,Northgate,₹1839,No
+2025-03-31,Desk lamp,Bright & Co,₹2699,No
+2025-03-31,Desk lamp,Papaya,₹1889,No
+2025-03-31,Desk lamp,Corner Cart,₹1869,No
+2025-03-31,Backpack,Northgate,₹2509,No
+2025-03-31,Backpack,Bright & Co,₹3409,No
+2025-03-31,Backpack,Papaya,₹2449,No
+2025-03-31,Backpack,Corner Cart,₹2539,No
+2025-03-31,Kettle,Northgate,₹1589,No
+2025-03-31,Kettle,Bright & Co,₹2129,No
+2025-03-31,Kettle,Papaya,₹1549,No
+2025-03-31,Kettle,Corner Cart,₹1689,No
+2025-03-31,Keyboard,Northgate,₹3759,No
+2025-03-31,Keyboard,Bright & Co,₹5219,No
+2025-03-31,Keyboard,Papaya,₹4029,No
+2025-03-31,Keyboard,Corner Cart,₹4139,No
+2025-04-07,Headphones,Northgate,₹8899,No
+2025-04-07,Headphones,Bright & Co,₹11649,No
+2025-04-07,Headphones,Papaya,₹8729,No
+2025-04-07,Headphones,Corner Cart,₹8679,No
+2025-04-07,Desk lamp,Northgate,₹1839,No
+2025-04-07,Desk lamp,Bright & Co,₹2699,No
+2025-04-07,Desk lamp,Papaya,₹1889,No
+2025-04-07,Desk lamp,Corner Cart,₹1859,No
+2025-04-07,Backpack,Northgate,₹2499,No
+2025-04-07,Backpack,Bright & Co,₹3399,No
+2025-04-07,Backpack,Papaya,₹2479,No
+2025-04-07,Backpack,Corner Cart,₹2529,No
+2025-04-07,Kettle,Northgate,₹1629,No
+2025-04-07,Kettle,Bright & Co,₹2099,No
+2025-04-07,Kettle,Papaya,₹1559,No
+2025-04-07,Kettle,Corner Cart,₹1679,No
+2025-04-07,Keyboard,Northgate,₹3769,No
+2025-04-07,Keyboard,Bright & Co,₹5169,No
+2025-04-07,Keyboard,Papaya,₹3989,No
+2025-04-07,Keyboard,Corner Cart,₹4169,No
+2025-04-14,Headphones,Northgate,₹8979,No
+2025-04-14,Headphones,Bright & Co,₹8939,Yes
+2025-04-14,Headphones,Papaya,₹8739,No
+2025-04-14,Headphones,Corner Cart,₹8589,No
+2025-04-14,Desk lamp,Northgate,₹1839,No
+2025-04-14,Desk lamp,Bright & Co,₹2079,Yes
+2025-04-14,Desk lamp,Papaya,₹1909,No
+2025-04-14,Desk lamp,Corner Cart,₹1859,No
+2025-04-14,Backpack,Northgate,₹2509,No
+2025-04-14,Backpack,Bright & Co,₹2639,Yes
+2025-04-14,Backpack,Papaya,₹2489,No
+2025-04-14,Backpack,Corner Cart,₹2539,No
+2025-04-14,Kettle,Northgate,₹1629,No
+2025-04-14,Kettle,Bright & Co,₹1619,Yes
+2025-04-14,Kettle,Papaya,₹1579,No
+2025-04-14,Kettle,Corner Cart,₹1669,No
+2025-04-14,Keyboard,Northgate,₹3219,Yes
+2025-04-14,Keyboard,Bright & Co,₹3929,Yes
+2025-04-14,Keyboard,Papaya,₹4009,No
+2025-04-14,Keyboard,Corner Cart,₹4209,No
+2025-04-21,Headphones,Northgate,₹9049,No
+2025-04-21,Headphones,Bright & Co,₹8979,Yes
+2025-04-21,Headphones,Papaya,₹8709,No
+2025-04-21,Headphones,Corner Cart,₹8659,No
+2025-04-21,Desk lamp,Northgate,₹1879,No
+2025-04-21,Desk lamp,Bright & Co,₹2089,Yes
+2025-04-21,Desk lamp,Papaya,₹1909,No
+2025-04-21,Desk lamp,Corner Cart,₹1849,No
+2025-04-21,Backpack,Northgate,₹2489,No
+2025-04-21,Backpack,Bright & Co,₹2579,Yes
+2025-04-21,Backpack,Papaya,₹2519,No
+2025-04-21,Backpack,Corner Cart,₹2149,Yes
+2025-04-21,Kettle,Northgate,₹1609,No
+2025-04-21,Kettle,Bright & Co,₹1599,Yes
+2025-04-21,Kettle,Papaya,₹1599,No
+2025-04-21,Kettle,Corner Cart,₹1699,No
+2025-04-21,Keyboard,Northgate,₹3769,No
+2025-04-21,Keyboard,Bright & Co,₹3929,Yes
+2025-04-21,Keyboard,Papaya,₹3989,No
+2025-04-21,Keyboard,Corner Cart,₹3599,Yes
+2025-04-28,Headphones,Northgate,₹9119,No
+2025-04-28,Headphones,Bright & Co,₹8899,No
+2025-04-28,Headphones,Papaya,₹8849,No
+2025-04-28,Headphones,Corner Cart,₹8709,No
+2025-04-28,Desk lamp,Northgate,₹1889,No
+2025-04-28,Desk lamp,Bright & Co,₹2079,No
+2025-04-28,Desk lamp,Papaya,₹1919,No
+2025-04-28,Desk lamp,Corner Cart,₹1839,No
+2025-04-28,Backpack,Northgate,₹2499,No
+2025-04-28,Backpack,Bright & Co,₹2629,No
+2025-04-28,Backpack,Papaya,₹2509,No
+2025-04-28,Backpack,Corner Cart,₹2539,No
+2025-04-28,Kettle,Northgate,₹1579,No
+2025-04-28,Kettle,Bright & Co,₹1599,No
+2025-04-28,Kettle,Papaya,₹1579,No
+2025-04-28,Kettle,Corner Cart,₹1679,No
+2025-04-28,Keyboard,Northgate,₹3789,No
+2025-04-28,Keyboard,Bright & Co,₹3889,No
+2025-04-28,Keyboard,Papaya,₹3999,No
+2025-04-28,Keyboard,Corner Cart,₹4179,No
+2025-05-05,Headphones,Northgate,₹9159,No
+2025-05-05,Headphones,Bright & Co,₹8879,No
+2025-05-05,Headphones,Papaya,₹8739,No
+2025-05-05,Headphones,Corner Cart,₹8649,No
+2025-05-05,Desk lamp,Northgate,₹1879,No
+2025-05-05,Desk lamp,Bright & Co,₹2069,No
+2025-05-05,Desk lamp,Papaya,₹1909,No
+2025-05-05,Desk lamp,Corner Cart,₹1789,No
+2025-05-05,Backpack,Northgate,₹2509,No
+2025-05-05,Backpack,Bright & Co,₹2609,No
+2025-05-05,Backpack,Papaya,₹2519,No
+2025-05-05,Backpack,Corner Cart,₹2529,No
+2025-05-05,Kettle,Northgate,₹1589,No
+2025-05-05,Kettle,Bright & Co,₹1599,No
+2025-05-05,Kettle,Papaya,₹1559,No
+2025-05-05,Kettle,Corner Cart,₹1669,No
+2025-05-05,Keyboard,Northgate,₹3849,No
+2025-05-05,Keyboard,Bright & Co,₹3929,No
+2025-05-05,Keyboard,Papaya,₹3389,Yes
+2025-05-05,Keyboard,Corner Cart,₹4129,No
+2025-05-12,Headphones,Northgate,₹9119,No
+2025-05-12,Headphones,Bright & Co,₹8959,No
+2025-05-12,Headphones,Papaya,₹7529,Yes
+2025-05-12,Headphones,Corner Cart,₹8599,No
+2025-05-12,Desk lamp,Northgate,₹1879,No
+2025-05-12,Desk lamp,Bright & Co,₹2059,No
+2025-05-12,Desk lamp,Papaya,₹1909,No
+2025-05-12,Desk lamp,Corner Cart,₹1789,No
+2025-05-12,Backpack,Northgate,₹2519,No
+2025-05-12,Backpack,Bright & Co,₹2609,No
+2025-05-12,Backpack,Papaya,₹2519,No
+2025-05-12,Backpack,Corner Cart,₹2519,No
+2025-05-12,Kettle,Northgate,₹1579,No
+2025-05-12,Kettle,Bright & Co,₹1619,No
+2025-05-12,Kettle,Papaya,₹1569,No
+2025-05-12,Kettle,Corner Cart,₹1679,No
+2025-05-12,Keyboard,Northgate,₹3859,No
+2025-05-12,Keyboard,Bright & Co,₹3929,No
+2025-05-12,Keyboard,Papaya,₹3919,No
+2025-05-12,Keyboard,Corner Cart,₹4149,No
+2025-05-19,Headphones,Northgate,₹9199,No
+2025-05-19,Headphones,Bright & Co,₹9099,No
+2025-05-19,Headphones,Papaya,₹8789,No
+2025-05-19,Headphones,Corner Cart,₹8619,No
+2025-05-19,Desk lamp,Northgate,₹1889,No
+2025-05-19,Desk lamp,Bright & Co,₹2079,No
+2025-05-19,Desk lamp,Papaya,₹1899,No
+2025-05-19,Desk lamp,Corner Cart,₹1759,No
+2025-05-19,Backpack,Northgate,₹2509,No
+2025-05-19,Backpack,Bright & Co,₹2599,No
+2025-05-19,Backpack,Papaya,₹2509,No
+2025-05-19,Backpack,Corner Cart,₹2549,No
+2025-05-19,Kettle,Northgate,₹1579,No
+2025-05-19,Kettle,Bright & Co,₹1639,No
+2025-05-19,Kettle,Papaya,₹1339,Yes
+2025-05-19,Kettle,Corner Cart,₹1699,No
+2025-05-19,Keyboard,Northgate,₹3859,No
+2025-05-19,Keyboard,Bright & Co,₹3929,No
+2025-05-19,Keyboard,Papaya,₹3969,No
+2025-05-19,Keyboard,Corner Cart,₹4179,No
+2025-05-26,Headphones,Northgate,₹9139,No
+2025-05-26,Headphones,Bright & Co,₹9159,No
+2025-05-26,Headphones,Papaya,₹8769,No
+2025-05-26,Headphones,Corner Cart,₹8569,No
+2025-05-26,Desk lamp,Northgate,₹1889,No
+2025-05-26,Desk lamp,Bright & Co,₹2089,No
+2025-05-26,Desk lamp,Papaya,₹1879,No
+2025-05-26,Desk lamp,Corner Cart,₹1769,No
+2025-05-26,Backpack,Northgate,₹2479,No
+2025-05-26,Backpack,Bright & Co,₹2569,No
+2025-05-26,Backpack,Papaya,₹2509,No
+2025-05-26,Backpack,Corner Cart,₹2559,No
+2025-05-26,Kettle,Northgate,₹1599,No
+2025-05-26,Kettle,Bright & Co,₹1639,No
+2025-05-26,Kettle,Papaya,₹1559,No
+2025-05-26,Kettle,Corner Cart,₹1709,No
+2025-05-26,Keyboard,Northgate,₹3839,No
+2025-05-26,Keyboard,Bright & Co,₹3909,No
+2025-05-26,Keyboard,Papaya,₹3969,No
+2025-05-26,Keyboard,Corner Cart,₹4179,No
+2025-06-02,Headphones,Northgate,₹9149,No
+2025-06-02,Headphones,Bright & Co,₹8969,No
+2025-06-02,Headphones,Papaya,₹8709,No
+2025-06-02,Headphones,Corner Cart,₹8459,No
+2025-06-02,Desk lamp,Northgate,₹1899,No
+2025-06-02,Desk lamp,Bright & Co,₹2109,No
+2025-06-02,Desk lamp,Papaya,₹1909,No
+2025-06-02,Desk lamp,Corner Cart,₹1799,No
+2025-06-02,Backpack,Northgate,₹2489,No
+2025-06-02,Backpack,Bright & Co,₹2559,No
+2025-06-02,Backpack,Papaya,₹2489,No
+2025-06-02,Backpack,Corner Cart,₹2549,No
+2025-06-02,Kettle,Northgate,₹1589,No
+2025-06-02,Kettle,Bright & Co,₹1649,No
+2025-06-02,Kettle,Papaya,₹1549,No
+2025-06-02,Kettle,Corner Cart,₹1689,No
+2025-06-02,Keyboard,Northgate,₹3879,No
+2025-06-02,Keyboard,Bright & Co,₹3919,No
+2025-06-02,Keyboard,Papaya,₹3939,No
+2025-06-02,Keyboard,Corner Cart,₹4189,No
+2025-06-09,Headphones,Northgate,₹8969,No
+2025-06-09,Headphones,Bright & Co,₹9069,No
+2025-06-09,Headphones,Papaya,₹8819,No
+2025-06-09,Headphones,Corner Cart,₹8369,No
+2025-06-09,Desk lamp,Northgate,₹1899,No
+2025-06-09,Desk lamp,Bright & Co,₹2109,No
+2025-06-09,Desk lamp,Papaya,₹1649,Yes
+2025-06-09,Desk lamp,Corner Cart,₹1819,No
+2025-06-09,Backpack,Northgate,₹2499,No
+2025-06-09,Backpack,Bright & Co,₹2589,No
+2025-06-09,Backpack,Papaya,₹2469,No
+2025-06-09,Backpack,Corner Cart,₹2569,No
+2025-06-09,Kettle,Northgate,₹1349,Yes
+2025-06-09,Kettle,Bright & Co,₹1649,No
+2025-06-09,Kettle,Papaya,₹1299,Yes
+2025-06-09,Kettle,Corner Cart,₹1709,No
+2025-06-09,Keyboard,Northgate,₹3889,No
+2025-06-09,Keyboard,Bright & Co,₹3929,No
+2025-06-09,Keyboard,Papaya,₹3939,No
+2025-06-09,Keyboard,Corner Cart,₹4149,No
+2025-06-16,Headphones,Northgate,₹9029,No
+2025-06-16,Headphones,Bright & Co,₹9159,No
+2025-06-16,Headphones,Papaya,₹8809,No
+2025-06-16,Headphones,Corner Cart,₹8319,No
+2025-06-16,Desk lamp,Northgate,₹1899,No
+2025-06-16,Desk lamp,Bright & Co,₹2109,No
+2025-06-16,Desk lamp,Papaya,₹1949,No
+2025-06-16,Desk lamp,Corner Cart,₹1799,No
+2025-06-16,Backpack,Northgate,₹2519,No
+2025-06-16,Backpack,Bright & Co,₹2569,No
+2025-06-16,Backpack,Papaya,₹2479,No
+2025-06-16,Backpack,Corner Cart,₹2569,No
+2025-06-16,Kettle,Northgate,₹1569,No
+2025-06-16,Kettle,Bright & Co,₹1689,No
+2025-06-16,Kettle,Papaya,₹1289,Yes
+2025-06-16,Kettle,Corner Cart,₹1689,No
+2025-06-16,Keyboard,Northgate,₹3249,Yes
+2025-06-16,Keyboard,Bright & Co,₹3959,No
+2025-06-16,Keyboard,Papaya,₹3979,No
+2025-06-16,Keyboard,Corner Cart,₹4119,No
+2025-06-23,Headphones,Northgate,₹7629,Yes
+2025-06-23,Headphones,Bright & Co,₹9169,No
+2025-06-23,Headphones,Papaya,₹7529,Yes
+2025-06-23,Headphones,Corner Cart,₹8289,No
+2025-06-23,Desk lamp,Northgate,₹1899,No
+2025-06-23,Desk lamp,Bright & Co,₹2129,No
+2025-06-23,Desk lamp,Papaya,₹1929,No
+2025-06-23,Desk lamp,Corner Cart,₹1809,No
+2025-06-23,Backpack,Northgate,₹2499,No
+2025-06-23,Backpack,Bright & Co,₹2529,No
+2025-06-23,Backpack,Papaya,₹2489,No
+2025-06-23,Backpack,Corner Cart,₹2549,No
+2025-06-23,Kettle,Northgate,₹1579,No
+2025-06-23,Kettle,Bright & Co,₹1669,No
+2025-06-23,Kettle,Papaya,₹1529,No
+2025-06-23,Kettle,Corner Cart,₹1699,No
+2025-06-23,Keyboard,Northgate,₹3819,No
+2025-06-23,Keyboard,Bright & Co,₹4009,No
+2025-06-23,Keyboard,Papaya,₹3959,No
+2025-06-23,Keyboard,Corner Cart,₹4129,No
+2025-06-30,Headphones,Northgate,₹9109,No
+2025-06-30,Headphones,Bright & Co,₹9239,No
+2025-06-30,Headphones,Papaya,₹8859,No
+2025-06-30,Headphones,Corner Cart,₹8309,No
+2025-06-30,Desk lamp,Northgate,₹1909,No
+2025-06-30,Desk lamp,Bright & Co,₹2139,No
+2025-06-30,Desk lamp,Papaya,₹1939,No
+2025-06-30,Desk lamp,Corner Cart,₹1809,No
+2025-06-30,Backpack,Northgate,₹2549,No
+2025-06-30,Backpack,Bright & Co,₹2519,No
+2025-06-30,Backpack,Papaya,₹2489,No
+2025-06-30,Backpack,Corner Cart,₹2579,No
+2025-06-30,Kettle,Northgate,₹1579,No
+2025-06-30,Kettle,Bright & Co,₹1659,No
+2025-06-30,Kettle,Papaya,₹1519,No
+2025-06-30,Kettle,Corner Cart,₹1729,No
+2025-06-30,Keyboard,Northgate,₹3849,No
+2025-06-30,Keyboard,Bright & Co,₹4049,No
+2025-06-30,Keyboard,Papaya,₹4009,No
+2025-06-30,Keyboard,Corner Cart,₹4149,No
+2025-07-07,Headphones,Northgate,₹7709,Yes
+2025-07-07,Headphones,Bright & Co,₹9189,No
+2025-07-07,Headphones,Papaya,₹7579,Yes
+2025-07-07,Headphones,Corner Cart,₹8249,No
+2025-07-07,Desk lamp,Northgate,₹1889,No
+2025-07-07,Desk lamp,Bright & Co,₹2169,No
+2025-07-07,Desk lamp,Papaya,₹1969,No
+2025-07-07,Desk lamp,Corner Cart,₹1829,No
+2025-07-07,Backpack,Northgate,₹2559,No
+2025-07-07,Backpack,Bright & Co,₹2529,No
+2025-07-07,Backpack,Papaya,₹2499,No
+2025-07-07,Backpack,Corner Cart,₹2589,No
+2025-07-07,Kettle,Northgate,₹1579,No
+2025-07-07,Kettle,Bright & Co,₹1649,No
+2025-07-07,Kettle,Papaya,₹1499,No
+2025-07-07,Kettle,Corner Cart,₹1759,No
+2025-07-07,Keyboard,Northgate,₹3849,No
+2025-07-07,Keyboard,Bright & Co,₹4039,No
+2025-07-07,Keyboard,Papaya,₹4029,No
+2025-07-07,Keyboard,Corner Cart,₹4159,No
+2025-07-14,Headphones,Northgate,₹8979,No
+2025-07-14,Headphones,Bright & Co,₹9179,No
+2025-07-14,Headphones,Papaya,₹8879,No
+2025-07-14,Headphones,Corner Cart,₹8159,No
+2025-07-14,Desk lamp,Northgate,₹1889,No
+2025-07-14,Desk lamp,Bright & Co,₹2169,No
+2025-07-14,Desk lamp,Papaya,₹1979,No
+2025-07-14,Desk lamp,Corner Cart,₹1839,No
+2025-07-14,Backpack,Northgate,₹2559,No
+2025-07-14,Backpack,Bright & Co,₹2519,No
+2025-07-14,Backpack,Papaya,₹2439,No
+2025-07-14,Backpack,Corner Cart,₹2569,No
+2025-07-14,Kettle,Northgate,₹1599,No
+2025-07-14,Kettle,Bright & Co,₹1659,No
+2025-07-14,Kettle,Papaya,₹1489,No
+2025-07-14,Kettle,Corner Cart,₹1759,No
+2025-07-14,Keyboard,Northgate,₹3849,No
+2025-07-14,Keyboard,Bright & Co,₹4089,No
+2025-07-14,Keyboard,Papaya,₹3979,No
+2025-07-14,Keyboard,Corner Cart,₹4189,No
+2025-07-21,Headphones,Northgate,₹9009,No
+2025-07-21,Headphones,Bright & Co,₹11869,No
+2025-07-21,Headphones,Papaya,₹8859,No
+2025-07-21,Headphones,Corner Cart,₹8159,No
+2025-07-21,Desk lamp,Northgate,₹1869,No
+2025-07-21,Desk lamp,Bright & Co,₹2809,No
+2025-07-21,Desk lamp,Papaya,₹1959,No
+2025-07-21,Desk lamp,Corner Cart,₹1819,No
+2025-07-21,Backpack,Northgate,₹2559,No
+2025-07-21,Backpack,Bright & Co,₹3279,No
+2025-07-21,Backpack,Papaya,₹2429,No
+2025-07-21,Backpack,Corner Cart,₹2189,Yes
+2025-07-21,Kettle,Northgate,₹1599,No
+2025-07-21,Kettle,Bright & Co,₹2139,No
+2025-07-21,Kettle,Papaya,₹1469,No
+2025-07-21,Kettle,Corner Cart,₹1799,No
+2025-07-21,Keyboard,Northgate,₹3839,No
+2025-07-21,Keyboard,Bright & Co,₹5309,No
+2025-07-21,Keyboard,Papaya,₹3959,No
+2025-07-21,Keyboard,Corner Cart,₹4159,No
+2025-07-28,Headphones,Northgate,₹8919,No
+2025-07-28,Headphones,Bright & Co,₹11819,No
+2025-07-28,Headphones,Papaya,₹8789,No
+2025-07-28,Headphones,Corner Cart,₹6909,Yes
+2025-07-28,Desk lamp,Northgate,₹1849,No
+2025-07-28,Desk lamp,Bright & Co,₹2799,No
+2025-07-28,Desk lamp,Papaya,₹1999,No
+2025-07-28,Desk lamp,Corner Cart,₹1839,No
+2025-07-28,Backpack,Northgate,₹2559,No
+2025-07-28,Backpack,Bright & Co,₹3299,No
+2025-07-28,Backpack,Papaya,₹2399,No
+2025-07-28,Backpack,Corner Cart,₹2589,No
+2025-07-28,Kettle,Northgate,₹1369,Yes
+2025-07-28,Kettle,Bright & Co,₹2149,No
+2025-07-28,Kettle,Papaya,₹1469,No
+2025-07-28,Kettle,Corner Cart,₹1819,No
+2025-07-28,Keyboard,Northgate,₹3769,No
+2025-07-28,Keyboard,Bright & Co,₹5299,No
+2025-07-28,Keyboard,Papaya,₹3989,No
+2025-07-28,Keyboard,Corner Cart,₹4169,No
+2025-08-04,Headphones,Northgate,₹8899,No
+2025-08-04,Headphones,Bright & Co,₹11679,No
+2025-08-04,Headphones,Papaya,₹8859,No
+2025-08-04,Headphones,Corner Cart,₹8079,No
+2025-08-04,Desk lamp,Northgate,₹1859,No
+2025-08-04,Desk lamp,Bright & Co,₹2819,No
+2025-08-04,Desk lamp,Papaya,₹1979,No
+2025-08-04,Desk lamp,Corner Cart,₹1859,No
+2025-08-04,Backpack,Northgate,₹2179,Yes
+2025-08-04,Backpack,Bright & Co,₹3329,No
+2025-08-04,Backpack,Papaya,₹2039,Yes
+2025-08-04,Backpack,Corner Cart,₹2629,No
+2025-08-04,Kettle,Northgate,₹1609,No
+2025-08-04,Kettle,Bright & Co,₹2139,No
+2025-08-04,Kettle,Papaya,₹1459,No
+2025-08-04,Kettle,Corner Cart,₹1829,No
+2025-08-04,Keyboard,Northgate,₹3769,No
+2025-08-04,Keyboard,Bright & Co,₹5299,No
+2025-08-04,Keyboard,Papaya,₹3939,No
+2025-08-04,Keyboard,Corner Cart,₹4239,No
+2025-08-11,Headphones,Northgate,₹8829,No
+2025-08-11,Headphones,Bright & Co,₹9019,Yes
+2025-08-11,Headphones,Papaya,₹8959,No
+2025-08-11,Headphones,Corner Cart,₹8119,No
+2025-08-11,Desk lamp,Northgate,₹1889,No
+2025-08-11,Desk lamp,Bright & Co,₹2149,Yes
+2025-08-11,Desk lamp,Papaya,₹1979,No
+2025-08-11,Desk lamp,Corner Cart,₹1859,No
+2025-08-11,Backpack,Northgate,₹2559,No
+2025-08-11,Backpack,Bright & Co,₹2539,Yes
+2025-08-11,Backpack,Papaya,₹2409,No
+2025-08-11,Backpack,Corner Cart,₹2659,No
+2025-08-11,Kettle,Northgate,₹1629,No
+2025-08-11,Kettle,Bright & Co,₹1639,Yes
+2025-08-11,Kettle,Papaya,₹1449,No
+2025-08-11,Kettle,Corner Cart,₹1839,No
+2025-08-11,Keyboard,Northgate,₹3749,No
+2025-08-11,Keyboard,Bright & Co,₹4059,Yes
+2025-08-11,Keyboard,Papaya,₹3939,No
+2025-08-11,Keyboard,Corner Cart,₹4249,No
+2025-08-18,Headphones,Northgate,₹8739,No
+2025-08-18,Headphones,Bright & Co,₹8989,Yes
+2025-08-18,Headphones,Papaya,₹8989,No
+2025-08-18,Headphones,Corner Cart,₹8119,No
+2025-08-18,Desk lamp,Northgate,₹1899,No
+2025-08-18,Desk lamp,Bright & Co,₹2139,Yes
+2025-08-18,Desk lamp,Papaya,₹1989,No
+2025-08-18,Desk lamp,Corner Cart,₹1859,No
+2025-08-18,Backpack,Northgate,₹2549,No
+2025-08-18,Backpack,Bright & Co,₹2549,Yes
+2025-08-18,Backpack,Papaya,₹2439,No
+2025-08-18,Backpack,Corner Cart,₹2639,No
+2025-08-18,Kettle,Northgate,₹1639,No
+2025-08-18,Kettle,Bright & Co,₹1639,Yes
+2025-08-18,Kettle,Papaya,₹1449,No
+2025-08-18,Kettle,Corner Cart,₹1839,No
+2025-08-18,Keyboard,Northgate,₹3749,No
+2025-08-18,Keyboard,Bright & Co,₹4089,Yes
+2025-08-18,Keyboard,Papaya,₹3959,No
+2025-08-18,Keyboard,Corner Cart,₹4259,No
+2025-08-25,Headphones,Northgate,₹8759,No
+2025-08-25,Headphones,Bright & Co,₹8979,No
+2025-08-25,Headphones,Papaya,₹9109,No
+2025-08-25,Headphones,Corner Cart,₹8129,No
+2025-08-25,Desk lamp,Northgate,₹1879,No
+2025-08-25,Desk lamp,Bright & Co,₹2159,No
+2025-08-25,Desk lamp,Papaya,₹1979,No
+2025-08-25,Desk lamp,Corner Cart,₹1839,No
+2025-08-25,Backpack,Northgate,₹2519,No
+2025-08-25,Backpack,Bright & Co,₹2569,No
+2025-08-25,Backpack,Papaya,₹2459,No
+2025-08-25,Backpack,Corner Cart,₹2639,No
+2025-08-25,Kettle,Northgate,₹1609,No
+2025-08-25,Kettle,Bright & Co,₹1629,No
+2025-08-25,Kettle,Papaya,₹1459,No
+2025-08-25,Kettle,Corner Cart,₹1829,No
+2025-08-25,Keyboard,Northgate,₹3769,No
+2025-08-25,Keyboard,Bright & Co,₹4089,No
+2025-08-25,Keyboard,Papaya,₹4009,No
+2025-08-25,Keyboard,Corner Cart,₹4209,No
+2025-09-01,Headphones,Northgate,₹8749,No
+2025-09-01,Headphones,Bright & Co,₹9069,No
+2025-09-01,Headphones,Papaya,₹9019,No
+2025-09-01,Headphones,Corner Cart,₹8029,No
+2025-09-01,Desk lamp,Northgate,₹1869,No
+2025-09-01,Desk lamp,Bright & Co,₹2199,No
+2025-09-01,Desk lamp,Papaya,₹1969,No
+2025-09-01,Desk lamp,Corner Cart,₹1829,No
+2025-09-01,Backpack,Northgate,₹2549,No
+2025-09-01,Backpack,Bright & Co,₹2589,No
+2025-09-01,Backpack,Papaya,₹2419,No
+2025-09-01,Backpack,Corner Cart,₹2639,No
+2025-09-01,Kettle,Northgate,₹1599,No
+2025-09-01,Kettle,Bright & Co,₹1609,No
+2025-09-01,Kettle,Papaya,₹1459,No
+2025-09-01,Kettle,Corner Cart,₹1829,No
+2025-09-01,Keyboard,Northgate,₹3719,No
+2025-09-01,Keyboard,Bright & Co,₹4049,No
+2025-09-01,Keyboard,Papaya,₹4029,No
+2025-09-01,Keyboard,Corner Cart,₹4159,No
+2025-09-08,Headphones,Northgate,₹7509,Yes
+2025-09-08,Headphones,Bright & Co,₹9019,No
+2025-09-08,Headphones,Papaya,₹8969,No
+2025-09-08,Headphones,Corner Cart,₹8069,No
+2025-09-08,Desk lamp,Northgate,₹1579,Yes
+2025-09-08,Desk lamp,Bright & Co,₹2199,No
+2025-09-08,Desk lamp,Papaya,₹1959,No
+2025-09-08,Desk lamp,Corner Cart,₹1819,No
+2025-09-08,Backpack,Northgate,₹2569,No
+2025-09-08,Backpack,Bright & Co,₹2589,No
+2025-09-08,Backpack,Papaya,₹2439,No
+2025-09-08,Backpack,Corner Cart,₹2249,Yes
+2025-09-08,Kettle,Northgate,₹1349,Yes
+2025-09-08,Kettle,Bright & Co,₹1619,No
+2025-09-08,Kettle,Papaya,₹1469,No
+2025-09-08,Kettle,Corner Cart,₹1839,No
+2025-09-08,Keyboard,Northgate,₹3709,No
+2025-09-08,Keyboard,Bright & Co,₹4049,No
+2025-09-08,Keyboard,Papaya,₹4029,No
+2025-09-08,Keyboard,Corner Cart,₹4189,No
+2025-09-15,Headphones,Northgate,₹8859,No
+2025-09-15,Headphones,Bright & Co,₹8909,No
+2025-09-15,Headphones,Papaya,₹8999,No
+2025-09-15,Headphones,Corner Cart,₹8089,No
+2025-09-15,Desk lamp,Northgate,₹1859,No
+2025-09-15,Desk lamp,Bright & Co,₹2209,No
+2025-09-15,Desk lamp,Papaya,₹1949,No
+2025-09-15,Desk lamp,Corner Cart,₹1809,No
+2025-09-15,Backpack,Northgate,₹2579,No
+2025-09-15,Backpack,Bright & Co,₹2609,No
+2025-09-15,Backpack,Papaya,₹2459,No
+2025-09-15,Backpack,Corner Cart,₹2659,No
+2025-09-15,Kettle,Northgate,₹1599,No
+2025-09-15,Kettle,Bright & Co,₹1619,No
+2025-09-15,Kettle,Papaya,₹1239,Yes
+2025-09-15,Kettle,Corner Cart,₹1829,No
+2025-09-15,Keyboard,Northgate,₹3699,No
+2025-09-15,Keyboard,Bright & Co,₹4099,No
+2025-09-15,Keyboard,Papaya,₹4059,No
+2025-09-15,Keyboard,Corner Cart,₹4169,No
+2025-09-22,Headphones,Northgate,₹8769,No
+2025-09-22,Headphones,Bright & Co,₹8909,No
+2025-09-22,Headphones,Papaya,₹9049,No
+2025-09-22,Headphones,Corner Cart,₹8049,No
+2025-09-22,Desk lamp,Northgate,₹1849,No
+2025-09-22,Desk lamp,Bright & Co,₹2209,No
+2025-09-22,Desk lamp,Papaya,₹1939,No
+2025-09-22,Desk lamp,Corner Cart,₹1809,No
+2025-09-22,Backpack,Northgate,₹2629,No
+2025-09-22,Backpack,Bright & Co,₹2649,No
+2025-09-22,Backpack,Papaya,₹2419,No
+2025-09-22,Backpack,Corner Cart,₹2649,No
+2025-09-22,Kettle,Northgate,₹1589,No
+2025-09-22,Kettle,Bright & Co,₹1599,No
+2025-09-22,Kettle,Papaya,₹1489,No
+2025-09-22,Kettle,Corner Cart,₹1819,No
+2025-09-22,Keyboard,Northgate,₹3689,No
+2025-09-22,Keyboard,Bright & Co,₹4169,No
+2025-09-22,Keyboard,Papaya,₹3999,No
+2025-09-22,Keyboard,Corner Cart,₹4169,No
+2025-09-29,Headphones,Northgate,₹8799,No
+2025-09-29,Headphones,Bright & Co,₹8839,No
+2025-09-29,Headphones,Papaya,₹9149,No
+2025-09-29,Headphones,Corner Cart,₹8099,No
+2025-09-29,Desk lamp,Northgate,₹1859,No
+2025-09-29,Desk lamp,Bright & Co,₹2169,No
+2025-09-29,Desk lamp,Papaya,₹1919,No
+2025-09-29,Desk lamp,Corner Cart,₹1809,No
+2025-09-29,Backpack,Northgate,₹2649,No
+2025-09-29,Backpack,Bright & Co,₹2669,No
+2025-09-29,Backpack,Papaya,₹2409,No
+2025-09-29,Backpack,Corner Cart,₹2599,No
+2025-09-29,Kettle,Northgate,₹1579,No
+2025-09-29,Kettle,Bright & Co,₹1599,No
+2025-09-29,Kettle,Papaya,₹1469,No
+2025-09-29,Kettle,Corner Cart,₹1809,No
+2025-09-29,Keyboard,Northgate,₹3709,No
+2025-09-29,Keyboard,Bright & Co,₹4129,No
+2025-09-29,Keyboard,Papaya,₹3979,No
+2025-09-29,Keyboard,Corner Cart,₹4199,No
+2025-10-06,Headphones,Northgate,₹8719,No
+2025-10-06,Headphones,Bright & Co,₹8819,No
+2025-10-06,Headphones,Papaya,₹9139,No
+2025-10-06,Headphones,Corner Cart,₹8079,No
+2025-10-06,Desk lamp,Northgate,₹1839,No
+2025-10-06,Desk lamp,Bright & Co,₹2179,No
+2025-10-06,Desk lamp,Papaya,₹1909,No
+2025-10-06,Desk lamp,Corner Cart,₹1779,No
+2025-10-06,Backpack,Northgate,₹2629,No
+2025-10-06,Backpack,Bright & Co,₹2659,No
+2025-10-06,Backpack,Papaya,₹2419,No
+2025-10-06,Backpack,Corner Cart,₹2609,No
+2025-10-06,Kettle,Northgate,₹1589,No
+2025-10-06,Kettle,Bright & Co,₹1589,No
+2025-10-06,Kettle,Papaya,₹1469,No
+2025-10-06,Kettle,Corner Cart,₹1819,No
+2025-10-06,Keyboard,Northgate,₹3689,No
+2025-10-06,Keyboard,Bright & Co,₹4189,No
+2025-10-06,Keyboard,Papaya,₹4009,No
+2025-10-06,Keyboard,Corner Cart,₹4199,No
+2025-10-13,Headphones,Northgate,₹8619,No
+2025-10-13,Headphones,Bright & Co,₹8809,No
+2025-10-13,Headphones,Papaya,₹9099,No
+2025-10-13,Headphones,Corner Cart,₹8129,No
+2025-10-13,Desk lamp,Northgate,₹1849,No
+2025-10-13,Desk lamp,Bright & Co,₹2199,No
+2025-10-13,Desk lamp,Papaya,₹1889,No
+2025-10-13,Desk lamp,Corner Cart,₹1779,No
+2025-10-13,Backpack,Northgate,₹2619,No
+2025-10-13,Backpack,Bright & Co,₹2669,No
+2025-10-13,Backpack,Papaya,₹2429,No
+2025-10-13,Backpack,Corner Cart,₹2599,No
+2025-10-13,Kettle,Northgate,₹1589,No
+2025-10-13,Kettle,Bright & Co,₹1599,No
+2025-10-13,Kettle,Papaya,₹1459,No
+2025-10-13,Kettle,Corner Cart,₹1829,No
+2025-10-13,Keyboard,Northgate,₹3749,No
+2025-10-13,Keyboard,Bright & Co,₹4159,No
+2025-10-13,Keyboard,Papaya,₹4029,No
+2025-10-13,Keyboard,Corner Cart,₹4199,No
+2025-10-20,Headphones,Northgate,₹8579,No
+2025-10-20,Headphones,Bright & Co,₹8759,No
+2025-10-20,Headphones,Papaya,₹9129,No
+2025-10-20,Headphones,Corner Cart,₹8089,No
+2025-10-20,Desk lamp,Northgate,₹1839,No
+2025-10-20,Desk lamp,Bright & Co,₹2219,No
+2025-10-20,Desk lamp,Papaya,₹1889,No
+2025-10-20,Desk lamp,Corner Cart,₹1769,No
+2025-10-20,Backpack,Northgate,₹2619,No
+2025-10-20,Backpack,Bright & Co,₹2649,No
+2025-10-20,Backpack,Papaya,₹2439,No
+2025-10-20,Backpack,Corner Cart,₹2599,No
+2025-10-20,Kettle,Northgate,₹1589,No
+2025-10-20,Kettle,Bright & Co,₹1599,No
+2025-10-20,Kettle,Papaya,₹1449,No
+2025-10-20,Kettle,Corner Cart,₹1859,No
+2025-10-20,Keyboard,Northgate,₹3779,No
+2025-10-20,Keyboard,Bright & Co,₹4179,No
+2025-10-20,Keyboard,Papaya,₹4059,No
+2025-10-20,Keyboard,Corner Cart,₹4189,No
+2025-10-27,Headphones,Northgate,₹8519,No
+2025-10-27,Headphones,Bright & Co,₹8599,No
+2025-10-27,Headphones,Papaya,₹8999,No
+2025-10-27,Headphones,Corner Cart,₹8089,No
+2025-10-27,Desk lamp,Northgate,₹1819,No
+2025-10-27,Desk lamp,Bright & Co,₹2229,No
+2025-10-27,Desk lamp,Papaya,₹1909,No
+2025-10-27,Desk lamp,Corner Cart,₹1789,No
+2025-10-27,Backpack,Northgate,₹2629,No
+2025-10-27,Backpack,Bright & Co,₹2619,No
+2025-10-27,Backpack,Papaya,₹2389,No
+2025-10-27,Backpack,Corner Cart,₹2579,No
+2025-10-27,Kettle,Northgate,₹1589,No
+2025-10-27,Kettle,Bright & Co,₹1569,No
+2025-10-27,Kettle,Papaya,₹1449,No
+2025-10-27,Kettle,Corner Cart,₹1589,Yes
+2025-10-27,Keyboard,Northgate,₹3739,No
+2025-10-27,Keyboard,Bright & Co,₹4209,No
+2025-10-27,Keyboard,Papaya,₹4049,No
+2025-10-27,Keyboard,Corner Cart,₹4149,No
+2025-11-03,Headphones,Northgate,₹8479,No
+2025-11-03,Headphones,Bright & Co,₹8639,No
+2025-11-03,Headphones,Papaya,₹9149,No
+2025-11-03,Headphones,Corner Cart,₹8239,No
+2025-11-03,Desk lamp,Northgate,₹1799,No
+2025-11-03,Desk lamp,Bright & Co,₹2219,No
+2025-11-03,Desk lamp,Papaya,₹1899,No
+2025-11-03,Desk lamp,Corner Cart,₹1789,No
+2025-11-03,Backpack,Northgate,₹2629,No
+2025-11-03,Backpack,Bright & Co,₹2609,No
+2025-11-03,Backpack,Papaya,₹2379,No
+2025-11-03,Backpack,Corner Cart,₹2189,Yes
+2025-11-03,Kettle,Northgate,₹1599,No
+2025-11-03,Kettle,Bright & Co,₹1549,No
+2025-11-03,Kettle,Papaya,₹1439,No
+2025-11-03,Kettle,Corner Cart,₹1879,No
+2025-11-03,Keyboard,Northgate,₹3769,No
+2025-11-03,Keyboard,Bright & Co,₹4269,No
+2025-11-03,Keyboard,Papaya,₹4029,No
+2025-11-03,Keyboard,Corner Cart,₹4069,No
+2025-11-10,Headphones,Northgate,₹8419,No
+2025-11-10,Headphones,Bright & Co,₹8769,No
+2025-11-10,Headphones,Papaya,₹7899,Yes
+2025-11-10,Headphones,Corner Cart,₹8239,No
+2025-11-10,Desk lamp,Northgate,₹1809,No
+2025-11-10,Desk lamp,Bright & Co,₹2219,No
+2025-11-10,Desk lamp,Papaya,₹1899,No
+2025-11-10,Desk lamp,Corner Cart,₹1799,No
+2025-11-10,Backpack,Northgate,₹2659,No
+2025-11-10,Backpack,Bright & Co,₹2589,No
+2025-11-10,Backpack,Papaya,₹2389,No
+2025-11-10,Backpack,Corner Cart,₹2609,No
+2025-11-10,Kettle,Northgate,₹1609,No
+2025-11-10,Kettle,Bright & Co,₹1549,No
+2025-11-10,Kettle,Papaya,₹1429,No
+2025-11-10,Kettle,Corner Cart,₹1879,No
+2025-11-10,Keyboard,Northgate,₹3789,No
+2025-11-10,Keyboard,Bright & Co,₹4289,No
+2025-11-10,Keyboard,Papaya,₹3429,Yes
+2025-11-10,Keyboard,Corner Cart,₹4059,No
+2025-11-17,Headphones,Northgate,₹8459,No
+2025-11-17,Headphones,Bright & Co,₹11339,No
+2025-11-17,Headphones,Papaya,₹9279,No
+2025-11-17,Headphones,Corner Cart,₹8269,No
+2025-11-17,Desk lamp,Northgate,₹1799,No
+2025-11-17,Desk lamp,Bright & Co,₹2899,No
+2025-11-17,Desk lamp,Papaya,₹1889,No
+2025-11-17,Desk lamp,Corner Cart,₹1799,No
+2025-11-17,Backpack,Northgate,₹2649,No
+2025-11-17,Backpack,Bright & Co,₹3399,No
+2025-11-17,Backpack,Papaya,₹2419,No
+2025-11-17,Backpack,Corner Cart,₹2609,No
+2025-11-17,Kettle,Northgate,₹1589,No
+2025-11-17,Kettle,Bright & Co,₹2019,No
+2025-11-17,Kettle,Papaya,₹1439,No
+2025-11-17,Kettle,Corner Cart,₹1869,No
+2025-11-17,Keyboard,Northgate,₹3259,Yes
+2025-11-17,Keyboard,Bright & Co,₹5579,No
+2025-11-17,Keyboard,Papaya,₹3979,No
+2025-11-17,Keyboard,Corner Cart,₹4019,No
+2025-11-24,Headphones,Northgate,₹8499,No
+2025-11-24,Headphones,Bright & Co,₹11299,No
+2025-11-24,Headphones,Papaya,₹9289,No
+2025-11-24,Headphones,Corner Cart,₹8219,No
+2025-11-24,Desk lamp,Northgate,₹1809,No
+2025-11-24,Desk lamp,Bright & Co,₹2939,No
+2025-11-24,Desk lamp,Papaya,₹1909,No
+2025-11-24,Desk lamp,Corner Cart,₹1799,No
+2025-11-24,Backpack,Northgate,₹2649,No
+2025-11-24,Backpack,Bright & Co,₹3439,No
+2025-11-24,Backpack,Papaya,₹2399,No
+2025-11-24,Backpack,Corner Cart,₹2569,No
+2025-11-24,Kettle,Northgate,₹1589,No
+2025-11-24,Kettle,Bright & Co,₹1999,No
+2025-11-24,Kettle,Papaya,₹1419,No
+2025-11-24,Kettle,Corner Cart,₹1879,No
+2025-11-24,Keyboard,Northgate,₹3889,No
+2025-11-24,Keyboard,Bright & Co,₹5599,No
+2025-11-24,Keyboard,Papaya,₹3349,Yes
+2025-11-24,Keyboard,Corner Cart,₹4049,No
+2025-12-01,Headphones,Northgate,₹8719,No
+2025-12-01,Headphones,Bright & Co,₹11349,No
+2025-12-01,Headphones,Papaya,₹9269,No
+2025-12-01,Headphones,Corner Cart,₹8309,No
+2025-12-01,Desk lamp,Northgate,₹1819,No
+2025-12-01,Desk lamp,Bright & Co,₹2979,No
+2025-12-01,Desk lamp,Papaya,₹1919,No
+2025-12-01,Desk lamp,Corner Cart,₹1799,No
+2025-12-01,Backpack,Northgate,₹2659,No
+2025-12-01,Backpack,Bright & Co,₹3449,No
+2025-12-01,Backpack,Papaya,₹2379,No
+2025-12-01,Backpack,Corner Cart,₹2579,No
+2025-12-01,Kettle,Northgate,₹1559,No
+2025-12-01,Kettle,Bright & Co,₹1989,No
+2025-12-01,Kettle,Papaya,₹1429,No
+2025-12-01,Kettle,Corner Cart,₹1869,No
+2025-12-01,Keyboard,Northgate,₹3919,No
+2025-12-01,Keyboard,Bright & Co,₹5559,No
+2025-12-01,Keyboard,Papaya,₹3939,No
+2025-12-01,Keyboard,Corner Cart,₹4049,No
+2025-12-08,Headphones,Northgate,₹8719,No
+2025-12-08,Headphones,Bright & Co,₹8779,Yes
+2025-12-08,Headphones,Papaya,₹9239,No
+2025-12-08,Headphones,Corner Cart,₹8249,No
+2025-12-08,Desk lamp,Northgate,₹1809,No
+2025-12-08,Desk lamp,Bright & Co,₹2289,Yes
+2025-12-08,Desk lamp,Papaya,₹1899,No
+2025-12-08,Desk lamp,Corner Cart,₹1789,No
+2025-12-08,Backpack,Northgate,₹2239,Yes
+2025-12-08,Backpack,Bright & Co,₹2679,Yes
+2025-12-08,Backpack,Papaya,₹2389,No
+2025-12-08,Backpack,Corner Cart,₹2609,No
+2025-12-08,Kettle,Northgate,₹1329,Yes
+2025-12-08,Kettle,Bright & Co,₹1519,Yes
+2025-12-08,Kettle,Papaya,₹1439,No
+2025-12-08,Kettle,Corner Cart,₹1829,No
+2025-12-08,Keyboard,Northgate,₹3979,No
+2025-12-08,Keyboard,Bright & Co,₹4299,Yes
+2025-12-08,Keyboard,Papaya,₹4019,No
+2025-12-08,Keyboard,Corner Cart,₹4019,No
+2025-12-15,Headphones,Northgate,₹8629,No
+2025-12-15,Headphones,Bright & Co,₹8809,Yes
+2025-12-15,Headphones,Papaya,₹9299,No
+2025-12-15,Headphones,Corner Cart,₹8259,No
+2025-12-15,Desk lamp,Northgate,₹1799,No
+2025-12-15,Desk lamp,Bright & Co,₹2249,Yes
+2025-12-15,Desk lamp,Papaya,₹1899,No
+2025-12-15,Desk lamp,Corner Cart,₹1829,No
+2025-12-15,Backpack,Northgate,₹2639,No
+2025-12-15,Backpack,Bright & Co,₹2689,Yes
+2025-12-15,Backpack,Papaya,₹2389,No
+2025-12-15,Backpack,Corner Cart,₹2599,No
+2025-12-15,Kettle,Northgate,₹1559,No
+2025-12-15,Kettle,Bright & Co,₹1509,Yes
+2025-12-15,Kettle,Papaya,₹1449,No
+2025-12-15,Kettle,Corner Cart,₹1809,No
+2025-12-15,Keyboard,Northgate,₹3979,No
+2025-12-15,Keyboard,Bright & Co,₹4279,Yes
+2025-12-15,Keyboard,Papaya,₹4079,No
+2025-12-15,Keyboard,Corner Cart,₹4019,No
+2025-12-22,Headphones,Northgate,₹8659,No
+2025-12-22,Headphones,Bright & Co,₹8749,No
+2025-12-22,Headphones,Papaya,₹9269,No
+2025-12-22,Headphones,Corner Cart,₹8209,No
+2025-12-22,Desk lamp,Northgate,₹1809,No
+2025-12-22,Desk lamp,Bright & Co,₹2249,No
+2025-12-22,Desk lamp,Papaya,₹1909,No
+2025-12-22,Desk lamp,Corner Cart,₹1829,No
+2025-12-22,Backpack,Northgate,₹2229,Yes
+2025-12-22,Backpack,Bright & Co,₹2689,No
+2025-12-22,Backpack,Papaya,₹2409,No
+2025-12-22,Backpack,Corner Cart,₹2609,No
+2025-12-22,Kettle,Northgate,₹1539,No
+2025-12-22,Kettle,Bright & Co,₹1519,No
+2025-12-22,Kettle,Papaya,₹1449,No
+2025-12-22,Kettle,Corner Cart,₹1799,No
+2025-12-22,Keyboard,Northgate,₹4029,No
+2025-12-22,Keyboard,Bright & Co,₹4269,No
+2025-12-22,Keyboard,Papaya,₹4099,No
+2025-12-22,Keyboard,Corner Cart,₹4029,No
+2025-12-29,Headphones,Northgate,₹8819,No
+2025-12-29,Headphones,Bright & Co,₹8699,No
+2025-12-29,Headphones,Papaya,₹9279,No
+2025-12-29,Headphones,Corner Cart,₹8189,No
+2025-12-29,Desk lamp,Northgate,₹1849,No
+2025-12-29,Desk lamp,Bright & Co,₹2219,No
+2025-12-29,Desk lamp,Papaya,₹1929,No
+2025-12-29,Desk lamp,Corner Cart,₹1809,No
+2025-12-29,Backpack,Northgate,₹2609,No
+2025-12-29,Backpack,Bright & Co,₹2639,No
+2025-12-29,Backpack,Papaya,₹2429,No
+2025-12-29,Backpack,Corner Cart,₹2629,No
+2025-12-29,Kettle,Northgate,₹1309,Yes
+2025-12-29,Kettle,Bright & Co,₹1529,No
+2025-12-29,Kettle,Papaya,₹1449,No
+2025-12-29,Kettle,Corner Cart,₹1779,No
+2025-12-29,Keyboard,Northgate,₹3459,Yes
+2025-12-29,Keyboard,Bright & Co,₹4269,No
+2025-12-29,Keyboard,Papaya,₹4129,No
+2025-12-29,Keyboard,Corner Cart,₹4029,No
